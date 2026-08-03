@@ -1,0 +1,20 @@
+{
+  "name": "herbcaudill",
+  "interface": {
+    "displayName": "Herb Caudill"
+  },
+  "plugins": [
+    {
+      "name": "beads",
+      "source": {
+        "source": "local",
+        "path": "./plugins/beads"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
