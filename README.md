@@ -6,7 +6,13 @@ Herb Caudill's plugin marketplace for Codex and Claude.
 
 ### Codex
 
-Add the marketplace and install a plugin:
+In the Codex app:
+
+1. Open **Settings → Plugins**.
+2. Click **Add marketplace** and enter `HerbCaudill/plugins`.
+3. Install **Beads** from the marketplace.
+
+Or install it with the Codex CLI:
 
 ```bash
 codex plugin marketplace add HerbCaudill/plugins
