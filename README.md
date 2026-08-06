@@ -43,6 +43,8 @@ Start a new conversation after installing or updating a plugin.
 
 ### Beads
 
-Adds the read-only Beads MCP server and teaches supported assistants to use its searchable inline issue list whenever you ask about multiple issues.
+Adds the read-only Beads MCP server and teaches supported assistants to use its inline list and detail views for one or more issues.
+
+Codex renders both views inline. Claude Code can query the same tools but currently uses a concise text fallback because it does not render MCP App widgets.
 
 The MCP server is distributed by [`@herbcaudill/beads-ui`](https://www.npmjs.com/package/@herbcaudill/beads-ui).

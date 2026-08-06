@@ -8,7 +8,7 @@
     {
       "name": "beads",
       "source": "./plugins/beads",
-      "description": "Browse Beads issues with a searchable inline view."
+      "description": "Query Beads issues from the current repository with read-only MCP tools."
     }
   ]
 }
