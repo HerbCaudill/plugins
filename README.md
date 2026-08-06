@@ -1,8 +1,10 @@
 # Plugins
 
-Herb Caudill's plugin marketplace for Codex and ChatGPT.
+Herb Caudill's plugin marketplace for Codex and Claude.
 
-## Install
+## Installation
+
+### Codex
 
 Add the marketplace and install a plugin:
 
@@ -13,10 +15,28 @@ codex plugin add beads@herbcaudill
 
 Start a new task after installing or updating a plugin.
 
+### Claude
+
+In the Claude Desktop app:
+
+1. Open **Customize → Plugins**.
+2. Under **Personal plugins**, click **+ → Add marketplace**.
+3. Choose **Add from a repository** and enter `HerbCaudill/plugins`.
+4. Install **Beads** from the marketplace.
+
+Or install it with the Claude Code CLI:
+
+```bash
+claude plugin marketplace add HerbCaudill/plugins
+claude plugin install beads@herbcaudill
+```
+
+Start a new conversation after installing or updating a plugin.
+
 ## Available plugins
 
 ### Beads
 
-Adds the read-only Beads MCP server and teaches Codex to use its searchable inline issue list whenever you ask about multiple issues.
+Adds the read-only Beads MCP server and teaches supported assistants to use its searchable inline issue list whenever you ask about multiple issues.
 
 The MCP server is distributed by [`@herbcaudill/beads-ui`](https://www.npmjs.com/package/@herbcaudill/beads-ui).

@@ -1,0 +1,14 @@
+{
+  "name": "herbcaudill",
+  "description": "Herb Caudill's plugin marketplace.",
+  "owner": {
+    "name": "Herb Caudill"
+  },
+  "plugins": [
+    {
+      "name": "beads",
+      "source": "./plugins/beads",
+      "description": "Browse Beads issues with a searchable inline view."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "beads",
+  "displayName": "Beads",
+  "version": "0.1.0",
+  "description": "Read-only Beads issue lists and inline views for Claude.",
+  "author": {
+    "name": "Herb Caudill",
+    "url": "https://github.com/HerbCaudill"
+  },
+  "homepage": "https://github.com/HerbCaudill/beads-ui",
+  "repository": "https://github.com/HerbCaudill/beads-ui",
+  "license": "MIT",
+  "keywords": ["beads", "issues", "tasks", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
