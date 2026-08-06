@@ -1,7 +1,7 @@
 {
   "name": "beads",
   "displayName": "Beads",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Read-only Beads issue data for Claude Code; inline views require an MCP Apps-capable host.",
   "author": {
     "name": "Herb Caudill",
